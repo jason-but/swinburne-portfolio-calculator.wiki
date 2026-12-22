@@ -3,7 +3,8 @@ The **Portfolio Configuration Validator** is one of the four applications instal
 > [!NOTE]
 > This application is a more complex version and less user friendly version of the [Portfolio Rubric Viewer](Portfolio-Rubric-Viewer). It is
 > intended to be used to prepare and debug problems in the [Portfolio Rubric File](Creating-the-Portfolio-Rubric-File). While students and
-> other staff can use this application, it will **NOT** provide any information that the other - more useful - programs provide.
+> other staff can use this application, it will **NOT** provide any more insightful information that the other - more useful - programs
+> provide.
 
 The application name is `portfolio_chkconfig`
 
