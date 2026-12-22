@@ -8,4 +8,4 @@ How you do this will be system-dependent:
 
 As such, please locate instructions to do so separately.
 
-Once, you have installed the correct version of Python, move on to next page
+Once, you have installed the correct version of Python, move on to [Creating a Virtual Environment](Creating-a-Virtual-Environment)
