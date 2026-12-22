@@ -2,7 +2,7 @@
 ### 🛜 Installation
  - 🐍 [Python Requirements](Python-Requirements)
  - 🔒 [Creating a Virtual Environment](Creating-a-Virtual-Environment)
- - ⏬ Installation
+ - ⏬ [Installing the Calculator](Installing-the-Calculator)
 ### ⚙️ Creating Configuration Files
  - 🌐 [Canvas API Token File](Creating-the-Canvas-Configuration-File)
  - 📊 [Portfolio Rubric File](Creating-the-Portfolio-Rubric-File)
