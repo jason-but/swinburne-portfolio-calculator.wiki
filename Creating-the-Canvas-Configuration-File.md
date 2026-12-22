@@ -36,4 +36,4 @@ On the page to create a new token:
 > to view it again. Use the instructions from the next section to save the token to a local file.
  
 
-`[Canvas Token Template file](https://raw.githubusercontent.com/jason-but/swinburne-portfolio-calculator/refs/heads/master/canvas_template.toml)`
+[Canvas Token Template file](https://raw.githubusercontent.com/jason-but/swinburne-portfolio-calculator/refs/heads/master/canvas_template.toml)
