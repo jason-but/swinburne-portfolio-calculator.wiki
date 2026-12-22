@@ -7,3 +7,4 @@
  - 🔍 [Portfolio Rubric Viewer](Portfolio-Rubric-Viewer)
  - ➕ [Portfolio Calculator](Portfolio-Calculator)
 ### 🎓 Staff Applications
+ - 📋 [Portfolio Configuration Validator](Portfolio-Configuration-Validator)
