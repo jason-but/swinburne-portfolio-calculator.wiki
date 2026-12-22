@@ -4,6 +4,6 @@
  - 🌐 [Canvas API Token File](Creating-the-Canvas-Configuration-File)
  - 📊 [Portfolio Rubric File](Creating-the-Portfolio-Rubric-File)
 ### 🪪 Student and/or Staff Applications
- - [Portfolio Rubric Viewer](Portfolio-Rubric-Viewer)
+ - 🔍 [Portfolio Rubric Viewer](Portfolio-Rubric-Viewer)
  - [Portfolio Calculator](Portfolio-Calculator)
 ### 🎓 Staff Applications
