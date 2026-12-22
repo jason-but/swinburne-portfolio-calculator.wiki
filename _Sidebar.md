@@ -1,6 +1,6 @@
 [[Home]]
 ### 🛜 Installation
- - 🐍 Python Requirements
+ - 🐍 [Python Requirements](Python-Requirements)
  - 🔒 Creating a Virtual Environment (optional)
  - ⏬ Installation
 ### ⚙️ Creating Configuration Files
