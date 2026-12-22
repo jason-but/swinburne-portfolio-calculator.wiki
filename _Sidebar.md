@@ -8,3 +8,4 @@
  - ➕ [Portfolio Calculator](Portfolio-Calculator)
 ### 🎓 Staff Applications
  - 📋 [Portfolio Configuration Validator](Portfolio-Configuration-Validator)
+ - 📈 [Portfolio Resulting](Portfolio-Resulting)
