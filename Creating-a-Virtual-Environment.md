@@ -1,45 +1,87 @@
-A Python virtual environment will create a sub-directory on your system with all relevant parts of the Portfolio Calculator, required libraries, and Python self-contained. This means that it will not impact on your system installation. The virtual environment can be removed by simply deleting the directory, reverting your system to a clean state. 
+A Python virtual environment will create a sub-directory on your system with all relevant parts of the **Portfolio Calculator**, required libraries, and Python self-contained. This means that it will not impact on your system installation. The virtual environment can be removed by simply deleting the directory, reverting your system to a clean state.
 
-In order to create the Virtual Environment, you must be running a shell 
+> [!NOTE]
+> Creating a Virtual Environment is not required, you can install the **Portfolio Calculator** as a global system-wide package.
+> Advantages of a Virtual Environment:
+> - The **Portfolio Calculator** will not interfere with other Python programs/packages.
+> - Other Python programs/packages will not interfere with the **Portfolio Calculator**.
+> - Removing the **Portfolio Calculator** from your system is as simple as deleting the Virtual Environment.
+>
+> Disadvantages of a Virtual Environment:
+> - Need to enter the environment every time you make a change.
+> - Need to enter the environment to run the **Portfolio Calculator** applications.
 
-On Windows this means either Command.com or PowerShell 
+# Creating the Virtual Environment
 
-On Linux or Mac this means a Terminal session 
+In order to create the Virtual Environment, you must be running a shell
+
+ - On Windows this means either `command.com` or `PowerShell`.
+ - On Linux or Mac this means a Terminal session.
 
 Once you are in the folder/directory under which you wish to create the Virtual Environment, execute: 
 
-python –m venv portfoliotest 
+```bash
+python –m venv portfolio
+```
 
-This will create a new directory called portfoliotest and install the Python Virtual Environment in that folder. 
+This will create a new directory called `portfolio` and install the Python Virtual Environment in that folder.
 
-Entering and the Virtual Environment 
+> [!NOTE]
+> All further instructions on this page assume your Virtual Environment is called `portfolio`. You can of course name it whatever you like.
 
-Before you can do anything within the Virtual Environment, you must enter it. Windows PowerShell will not let you enter the environment by default. In order to do so you must either: 
+# Entering the Virtual Environment 
 
-Set-ExecutionPolicy Unrestricted -Scope Process 
-This will temporarily allow you to launch the Virtual Environment for this PowerShell session only. If you use this option, you will be required to run this every time you want to use this Virtual Environment 
+Before you can do anything within the Virtual Environment, you must enter it.
 
-Set-ExecutionPolicy RemoteSigned -Scope CurrentUser 
-This will permanently change the PowerShell settings to allow you to launch the Virtual Environment in the future without entering this command 
+## Entering the Virtual Environment on Linux or Mac
 
-To launch the Virtual Environment, first change into the newly created portfoliotest directory. Then execute: 
+To launch the Virtual Environment, first change into the newly created `portfolio` directory, then execute:
 
-Linux or Mac 
+```bash
+. bin/activate
+```
 
-. bin/activate 
+## Entering the Virtual Environment on Windows
 
-Windows Command.com 
+> [!WARNING]
+> Windows `PowerShell` will not let you enter the environment by default. In order to do so you must execute either:
+> 1. `Set-ExecutionPolicy Unrestricted -Scope Process`\
+>    This will temporarily allow you to launch the Virtual Environment for this PowerShell session only. If you use this option, you will be required to run this every time you want to use this Virtual Environment.
+> 2. `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`\
+>    This will permanently change the PowerShell settings to allow you to launch the Virtual Environment in the future without entering this command.
 
-Scripts\activate.bat 
+To launch the Virtual Environment, first change into the newly created `portfolio` directory, then:
 
-Windows PowerShell 
-
-Scripts\activate.ps1 
-
+1. If using `command.com`, execute:
+   ```bash
+   Scripts\activate.bat
+   ```
+2. If using Windows PowerShell , execute:
+   ```bash
+   Scripts\activate.ps1
+   ```
  
+## After running command
 
-After running these commands, the command line prompt should change and contain the prefix (portfoliotest) to signify that you are now inside the Virtual Environment 
+Once the command to enter the Virtual Environment has been executed, the command line prompt should change and contain the prefix `(portfolio)` to signify that you are now inside the Virtual Environment.
 
-All commands now entered will run inside this Virtual Environment. 
+# Installing and Running the Portfolio Calculator
 
-You can leave the Virtual Environment by either executing deactivate, or by closing the Shell. 
+> [!WARNING]
+> You must install and run all **Portfolio Calculator** commands from within the Virtual Environment.
+
+Please see installation instructions at [Installing the Calculator](Installing-the-Calculator)
+
+# Leaving the Virtual Environment
+
+If you ever need to leave the Virtual Environment, execute:
+
+```bash
+deactivate
+```
+
+Alternatively, you can close your Shell application.
+
+# Re-entering the Virtual Environment
+
+If you ever need to re-enter the Virtual Environment, either because you accidentally left it, or you have rebooted your computer since the install, simply follow the steps above to **Enter the Virtual Environment**
