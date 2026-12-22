@@ -2,4 +2,5 @@
 ### ℹ️ Information
 ### ⚙️ Creating Configuration Files
  - [Canvas API Token File](Creating-the-Canvas-Configuration-File)
-### 💻 Developer Documentation
+### 📱 Student and/or Staff Applications
+### 🎓 Staff Applications
