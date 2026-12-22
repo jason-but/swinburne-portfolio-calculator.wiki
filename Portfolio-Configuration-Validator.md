@@ -1,108 +1,99 @@
-Creating the Portfolio TOML File 
+Header to be written still
 
-Please use the provided template and instructions to put together a TOML file to describe your Portfolio 
+***
+# Creating the Portfolio TOML File 
+
+First download a compy of the provided template file from: [[https://github.com/jason-but/swinburne-portfolio-calculator/blob/master/portfolio_template.toml]]
+
+Rename the file to something sensible to better reflect your Unit Code. 
+
+> [!TIP]
+> All the instructions below assume you have named this file `abc12345.toml`
+
+The template file contain instructions on how to populate this file to describe your Portfolio Rubric and calculation method.
+
+> [!WARNING]
+> You may need to edit and modify this file multiple times as you progress through the testing outlined below, do not delete the
+> instructions in the file comments until you have successfully described your Portfolio.
+
+ and edit this file using the isntruction
+[text](url)Please use the provided template and instructions to put together a TOML file to describe your Portfolio 
 It would be easier if your TOML file is located in your Virtual Environment directory. All the examples below assume a TOML file called abc12345.toml 
 
- Application portfolio_chkconfig – Validate the Portfolio TOML File 
+***
+# Validate the Portfolio TOML File
 
-The first of the two installed applications in portfolio_chkconfig 
+The generated TOML file can be validated using the `portfolio_chkconfig` application. Executing the command with the `-h` or `--help` parameters will print usage to the screen. The output is shown below.
 
-You may check the options for running this by executing the command with the –h flag. The output will be as below: 
+```bash
+portfolio_chkconfig -h
+usage: portfolio_chkconfig [-c CANVASAPI_CONFIG] [-n] [-h] [-v] [-V] portfolio_config
 
-(portfoliotest) jbut ~/Documents/portfoliotest $ portfolio_chkconfig –h 
-usage: portfolio_chkconfig [-n] [-h] [-v] [-V] portfolio_config 
- 
-Check and validate a Portfolio TOML Configuration file. Once the format and contents of the file are validated, a scrollable interface is provided to allow inspection of the Portfolio parameters and calculation process 
- 
-Portfolio configuration: 
-  portfolio_config  Path to the Portfolio TOML Configuration file 
- 
-Canvas; 
-  -c, --canvasapi_config CANVASAPI_CONFIG 
-                    Path to the TOML Configuration file containing your Canvas API Token 
- 
-Output: 
-  -n, --no-display  Do not display Portfolio Configuration, only validate the TOML file 
- 
-Extra functionality: 
-  -h, --help        Show this help message and exit 
-  -v, --verbose     Verbose mode. Causes portfolio_chkconfig to print debugging messages while running. Multiple -v options increase the verbosity. The maximum is 2. 
-  -V, --version     show program's version number and exit 
- 
-Part of the swinburne_portfolio_calculator package (v0.0.1) 
+Check and validate a Portfolio TOML Configuration file. Once the format and contents of the file are validated, an interactive interface is provided to allow inspection of the Portfolio parameters and calculation process
 
-Step 1 – Validate TOML File Formatting 
+Portfolio configuration:
+  portfolio_config      Path to the Portfolio TOML Configuration file
 
-The first step is to validate that you have not made any syntax errors in your TOML file. Please execute: 
+Canvas:
+  -c, --canvasapi_config CANVASAPI_CONFIG
+                        Path to the TOML Configuration file containing your Canvas API Token
 
-portfolio_chkconfig –n abc12345.toml 
+Output:
+  -n, --no-display      Do not display Portfolio Configuration, only validate the TOML file
+
+Extra functionality:
+  -h, --help            Show this help message and exit
+  -v, --verbose         Verbose mode. Causes portfolio_chkconfig to print debugging messages while running. Multiple -v options increase the verbosity. The maximum is 2.
+  -V, --version         show program's version number and exit
+
+Part of the swinburne_portfolio_calculator package (v0.0.1)
+```
+
+The application supports multiple options and parameters as listed below:
+| Parameter             | Description                                                                     |
+|-----------------------|---------------------------------------------------------------------------------|
+| `portfolio_config`    | (**Required**) TOML file to be validated                                        |
+| `-c canvasapi_config` | (**Optional**) TOML file containing your Canvas API Token (see: [Canvas API Token File](Creating-the-Canvas-Configuration-File)) |
+| `-n`                  | (**Optional**) Do not run the Portfolio Browser after validation                |
+| `-v` or `-vv`         | (**Optional**) Increase verbosity of logging to help debug the TOML file errors |
+
+The steps for validation below will call this program with different parameters at each step.
+
+***
+## Step 1 - Validate TOML File Formatting
+
+The first step is to validate that you have not made any syntax errors in your TOML file. Execute: 
+
+```bash
+portfolio_chkconfig –n abc12345.toml
+```
 
 This program will load the TOML file and validate the formatting. If there are no issues, it will print to the screen that the Portfolio configuration has been validated. 
 
-If there are Syntax errors in your file, it will locate and display exactly what you got wrong 
+If there are Syntax errors in your file, it will locate and display exactly what you got wrong.
 
-NOTE: The error messages are an automated part of the Python system and are geared towards a programmer. Some of the messages are obvious, others less so. Perhaps ask the AI to decode them if you do not understand 
+> [!TIP]
+> The error messages are an automated part of the Python system and are geared towards a programmer. Some of the messages are obvious,
+> others less so. Perhaps ask the AI to decode them if you do not understand.
 
-If you are having issues trying to figure things out, you can get the application to print some debugging messages by attaching either -v or -vv to the end of the command line (see help message above for more information) 
+If you are having issues trying to figure things out, you can get the application to print some debugging messages by attaching either `-v` or `-vv` to the end of the command line (see above for more information) 
 
-Step 2 – Validate Canvas Configuration 
+***
+## Step 2 – Validate Canvas Configuration 
 
 Now that you have confirmed the format of your Portfolio Configuration TOML file, you now need to validate it against the Canvas Shell to ensure that you have properly specified both the Unit and Assessment information within the Configuration file. 
 
-In order to do this, you need to give permission for the Portfolio Calculator tools to access Canvas on your behalf, this is done via a Canvas Token. 
+In order to do this, you need to give permission for the Portfolio Calculator tools to access Canvas on your behalf, this is done via a Canvas API Token that you should have already generated and saved as per the instructions in [Canvas API Token File](Creating-the-Canvas-Configuration-File)
 
-The Canvas API Key 
+You will now run the `portfolio_chkconfig` application with the Canvas TOML file as an option. Assuming you saved your Canvas Token in a file called `canvas.toml`, execute the command:
 
-The first step is to generate a Canvas API Token. To generate a key, you must login to Canvas and: 
+```bash
+portfolio_chkconfig –n abc12345.toml -c canvas.toml
+```
 
-Click on Account in the top left of the page 
-
-Select Settings from the menu that appears 
-
-Scroll to the bottom of the Approved Integrations section 
-
-Click on + New access token 
-
-On the page to create: 
-
-Provide a Purpose for the Access Token. This can be whatever you like but you can call it Portfolio Calculator if you have no imagination 
-
-Set Expires as the Token expiry date. I set mine to never. Setting another date means you will need to regenerate the token at some point 
-
-Click on Generate Token 
-
-The token will be displayed to screen, copy and paste it into a file immediately. Once you exit from the page, Canvas will not allow you to view it again 
-
-The Token itself MUST be kept private. This token will allow any application or user to access all of your Canvas Shells and update change anything. Do NOT provide this token to other people or students. Do not save this token in a shared directory 
-
-You may revoke your Token at any point via the Account->Settings page if it is compromised in any way or you no longer need it 
-
-Once you have generated your token, you need to save it in a TOML file in the Virtual Environment folder 
-
-The contents of this file need to match: 
-
-# ── Canvas API Token ──────────────────────────────────────────────────── 
-# This file contains the API Token to allow the Portfolio Calculator to 
-# access Canvas to download/upload results 
-# 
-# NOTE: The contents of this file are sensitive, DO NOT SHARE 
-# ──────────────────────────────────────────────────────────────────────── 
-canvas_token = ”paste-your-long-canvas-token-here”  
- 
-
-The commented contents can be modified, but it is important that: 
-
-The entire Canvas Token from the Canvas web site is pasted into this file 
-
-The Token as provided MUST be contained within quotation marks 
-
-Validating Configuration 
-
-You will now run the portfolio_chkconfig application with the Canvas TOML file as an option. Assuming you saved your Canvas Token (as above) in a file called canvas.toml, execute the command: 
-
-portfolio_chkconfig –n abc12345.toml -c canvas.toml 
-
-Notice that we are still using the –n flag to ensure that we are not displaying the configuration detail. This will come later. Also notice the use of the new optional command (-c) to specify the Canvas configuration file. 
+> [!TIP]
+> Notice that we are still using the `–n` flag to ensure that we are not displaying the configuration detail. This will come later. Also
+> notice the use of the new optional command (`-c`) to specify the Canvas configuration file.
 
 As before, the program will load and validate the format of your Portfolio Configuration file, it will then use the Canvas Token to connect to Canvas and: 
 
