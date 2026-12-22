@@ -1,5 +1,5 @@
 [[Home]]
 ### ℹ️ Information
 ### ⚙️ Creating Configuration Files
- - [[foo]]
+ - [[Creating the Canvas Configuration File]]
 ### 💻 Developer Documentation
