@@ -2,5 +2,7 @@
 ### ℹ️ Information
 ### ⚙️ Creating Configuration Files
  - [Canvas API Token File](Creating-the-Canvas-Configuration-File)
-### 📱 Student and/or Staff Applications
+### 🪪 Student and/or Staff Applications
+ - [Portfolio Rubric Viewer](Portfolio-Rubric-Viewer)
+ - [Portfolio Calculator](Portfolio-Calculator)
 ### 🎓 Staff Applications
