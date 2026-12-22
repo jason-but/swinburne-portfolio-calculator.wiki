@@ -55,6 +55,15 @@ canvas_token = "paste-token-here"
 > - Make sure you copy **ALL** characters of the Token, and do **NOT** include any extra spaces.
 > - Do **NOT** delete the quotes `"` surrounding the actual token string from the template file.
 
+> [!TIP]
+> The name of this file is not important, but it is recommended to give it the filename extenstion `.toml` to avoid confusion. Good
+> suggestions for this filename:
+> 1. `canvas.toml`
+> 2. `canvas_token.toml`
+
+> [!TIP]
+> If you are involved in multiple Portfolio Units, you can re-use this one token file for all these Units.
+
 # Revoking a Canvas API Token
 
 You can revoke your Token at any time via the **Accounts->Settings** page.
