@@ -1,7 +1,7 @@
 [[Home]]
 ### 🛜 Installation
  - 🐍 [Python Requirements](Python-Requirements)
- - 🔒 Creating a Virtual Environment (optional)
+ - 🔒 [Creating a Virtual Environment](Creating-a-Virtual-Environment)
  - ⏬ Installation
 ### ⚙️ Creating Configuration Files
  - 🌐 [Canvas API Token File](Creating-the-Canvas-Configuration-File)
