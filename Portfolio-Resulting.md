@@ -153,7 +153,7 @@ By default, the application will download Portfolio Assessments and calculate th
 
 The application also provides two options for different mechanisms for outputting results. These options can be used both separately and together.
 
-## Generate a Spreadsheet (`-c`/`--excel-path`)
+## Generate a Spreadsheet (`-x`/`--excel-path`)
 
 Specification of this option will cause the calculator to output the Portfolio results to an Excel spreadsheet. This parameter can be provided in two different ways: 
  - `--excel-path directory` - The application will create an Excel Spreadsheet in the specified directory. The Spreadsheet filename will be in the format `ABC12345_Portfolio.xlsx`, where `ABC12345` is the Unit Code as defined in the Portfolio configuration file.
@@ -235,7 +235,7 @@ As a predominately staff tool, the application supports outputting debug message
 
 Specifying this flag will increase the level of output while the program is running. It may help identify any obvious issues.
 
-`-vv`/`--verbose --verbose`
+### `-vv`/`--verbose --verbose`
 
 Specifying the flag twice will increase the level of output.  In particular, this will cause detailed information about how each student’s Base/Bonus grade was calculated.
 
